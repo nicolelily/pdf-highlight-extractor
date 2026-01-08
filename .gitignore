@@ -42,6 +42,7 @@ env/
 *.pdf
 *.md
 !README.md
+!CLAUDE.md
 
 # Temp files
 *.tmp
